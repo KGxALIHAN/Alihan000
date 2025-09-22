@@ -9,4 +9,3 @@ Alihan = Human("alihan", 19)
 print(Alihan)
 
 
-    
